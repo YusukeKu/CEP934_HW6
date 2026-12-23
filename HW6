@@ -743,3 +743,66 @@ Agreement (kappas) between the Original and Cross-Validated Group Memberships:
 Cohen's kappa         0.621       13.705             0
 Fleiss's kappa        0.621       13.616             0
 
+
+> HOMOGENEITY(d, 'ClassSize', c('TEST1','TEST2','TEST3'))
+
+Covariance matrix for Group1
+
+      TEST1 TEST2 TEST3
+TEST1 20.25  4.62 -2.41
+TEST2  4.62 18.79  2.51
+TEST3 -2.41  2.51  9.88
+
+Covariance matrix for Group2
+
+      TEST1 TEST2 TEST3
+TEST1 12.71 -1.58  2.54
+TEST2 -1.58 20.71  0.18
+TEST3  2.54  0.18 10.51
+
+Covariance matrix for Group3
+
+      TEST1 TEST2 TEST3
+TEST1 16.89  1.67  0.69
+TEST2  1.67 14.19  0.13
+TEST3  0.69  0.13 13.63
+
+
+Bartlett test of HOMOGENEITY of variances (parametric):
+
+Bartlett's K-squared =35.289  df =2  p value =0
+
+
+Fligner-Killeen test of HOMOGENEITY of variances (non parametric):
+
+Fligner-Killeen chi-squared =35.684  df =2  p value =0
+
+
+Pooled within groups covariance matrix from SPSS:
+
+       TEST1  TEST2  TEST3
+TEST1 16.464  1.459  0.318
+TEST2  1.459 18.283  0.977
+TEST3  0.318  0.977 11.134
+
+
+Pooled within groups correlation matrix from SPSS:
+
+      TEST1 TEST2 TEST3
+TEST1 1.000 0.084 0.023
+TEST2 0.084 1.000 0.068
+TEST3 0.023 0.068 1.000
+
+
+Box Test of equality of covariance matrices:
+
+Log determinants:
+
+       Log Determinant
+1                8.089
+2                7.865
+3                8.078
+Pooled           8.105
+
+
+M = 25.209  F = 2.062  df1 = 12  df2 = 233001.65  p = 0.01609
